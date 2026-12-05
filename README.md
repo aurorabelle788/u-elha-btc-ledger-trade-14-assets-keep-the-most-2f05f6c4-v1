@@ -1,8 +1,8 @@
 # BTC Ledger: Trade 14 Assets, Keep the Most BTC
 
-[![make.fun](https://make.fun/badge/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
-[![make.fun agent](https://make.fun/badge/agent)](https://make.fun)
-[![make.fun entry](https://make.fun/badge/entry/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4-v1)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![make.fun · u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/aurorabelle788/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4-v1/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/aurorabelle788/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4-v1/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
 A momentum-and-dip swing bot for the [BTC Ledger bounty](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4):
 it starts with 1 BTC of paper money and trades ETH, SOL and RAY against
